@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Food Delivery Tracker",
+    "slug": "food-delivery-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFF8F1",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.example.fooddeliverytracker"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
